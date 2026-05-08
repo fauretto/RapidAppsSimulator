@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RapidAppsSimulator.App/RapidAppsSimulator.App.csproj" />
+    <Project Path="src/RapidAppsSimulator.Core/RapidAppsSimulator.Core.csproj" />
+    <Project Path="src/RapidAppsSimulator.Tests/RapidAppsSimulator.Tests.csproj" />
+  </Folder>
+</Solution>
